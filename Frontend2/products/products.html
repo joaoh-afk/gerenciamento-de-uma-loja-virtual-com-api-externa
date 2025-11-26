@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciar Produtos</title>
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="../../index.html">Início</a>
+            <a href="../users/users.html">Usuários</a>
+            <a href="products.html">Produtos</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Produtos</h1>
+
+        <div class="form-card">
+            <h2>Adicionar Novo Produto</h2>
+            <form id="productForm">
+                <div class="form-group">
+                    <label for="title">Título (3-50 carac.):</label>
+                    <input type="text" id="title" placeholder="Ex: iPhone 9">
+                </div>
+                <div class="form-group">
+                    <label for="description">Descrição (3-50 carac.):</label>
+                    <input type="text" id="description" placeholder="Breve descrição">
+                </div>
+                <div class="form-group">
+                    <label for="brand">Marca (3-50 carac.):</label>
+                    <input type="text" id="brand" placeholder="Ex: Apple">
+                </div>
+                <div class="form-group">
+                    <label for="category">Categoria (3-50 carac.):</label>
+                    <input type="text" id="category" placeholder="Ex: smartphones">
+                </div>
+                <div class="form-group">
+                    <label for="price">Preço (0-120):</label>
+                    <input type="number" id="price" step="0.01" placeholder="Ex: 99.99">
+                </div>
+                <div class="form-group">
+                    <label for="thumbnail">URL da Foto (Opcional):</label>
+                    <input type="url" id="thumbnail" placeholder="http://...">
+                </div>
+                <button type="submit">Adicionar Produto</button>
+            </form>
+        </div>
+
+        <div id="productsList" class="grid-container">
+            <p>Carregando produtos...</p>
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+</body>
+</html>

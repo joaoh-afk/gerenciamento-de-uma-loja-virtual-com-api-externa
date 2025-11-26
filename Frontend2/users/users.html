@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciar Usuários</title>
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="../../index.html">Início</a>
+            <a href="users.html">Usuários</a>
+            <a href="../products/products.html">Produtos</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Usuários</h1>
+
+        <div class="form-card">
+            <h2>Adicionar Novo Usuário</h2>
+            <form id="userForm">
+                <div class="form-group">
+                    <label for="firstName">Nome (3-50 carac.):</label>
+                    <input type="text" id="firstName" placeholder="Ex: João">
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Sobrenome (3-50 carac.):</label>
+                    <input type="text" id="lastName" placeholder="Ex: Silva">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="joao@exemplo.com">
+                </div>
+                <div class="form-group">
+                    <label for="age">Idade (0-120):</label>
+                    <input type="number" id="age" placeholder="Ex: 25">
+                </div>
+                <div class="form-group">
+                    <label for="image">URL da Foto (Opcional):</label>
+                    <input type="url" id="image" placeholder="http://...">
+                </div>
+                <button type="submit">Adicionar Usuário</button>
+            </form>
+        </div>
+
+        <div id="usersList" class="grid-container">
+            <p>Carregando usuários...</p>
+        </div>
+    </div>
+
+    <script src="users.js"></script>
+</body>
+</html>
